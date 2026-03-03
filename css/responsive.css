@@ -1,0 +1,285 @@
+/* ==========================================================================
+   TABLE OF CONTENTS - RESPONSIVE MEDIA QUERIES
+   ==========================================================================
+   01. Tablets & Smaller Desktops (Max Width: 1024px)
+   02. Mobile Phones (Max Width: 768px)
+   03. Extra Small Devices (Max Width: 480px)
+   ========================================================================== */
+
+/* ==========================================================================
+   01. Tablets & Smaller Desktops (Max Width: 1024px)
+   ========================================================================== */
+   @media (max-width: 1024px) {
+    html {
+        font-size: 55%;
+    }
+
+    .cText {
+        width: 100%;
+        text-align: center;
+        background: rgba(255, 255, 255, 0.8);
+        padding: 30px;
+        border-radius: 15px;
+    }
+
+    .cText h2::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .cText p {
+        width: 100%;
+    }
+
+    .about-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .about-inner {
+        width: 100%;
+        text-align: left;
+    }
+
+    .about-bottom:nth-child(even) {
+        flex-direction: column-reverse;
+    }
+
+    .product-card {
+        flex-direction: column-reverse;
+        text-align: left;
+        gap: 30px;
+        padding-bottom: 40px;
+        margin-bottom: 40px;
+        border-bottom: 2px dashed rgba(11, 94, 37, 0.2);
+    }
+
+    .product-card:last-child {
+        border-bottom: none;
+    }
+
+    .product-info,
+    .product-image {
+        flex: 0 0 100%;
+    }
+
+    .inner-disc {
+        width: 100%;
+        text-align: left;
+    }
+
+    .right-aligned-banner .inner-disc {
+        margin: 0 auto;
+        text-align: right;
+    }
+
+    .right-aligned-banner .inner-disc p {
+        margin: 35px auto 0 auto;
+    }
+
+    .pricing-cards {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .blog-inner {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .blog-inner > div {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+}
+
+/* ==========================================================================
+   02. Mobile Phones (Max Width: 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+    html {
+        font-size: 50%;
+    }
+
+    .btn-classic {
+        padding: 15px 28px;
+        font-size: 1.8rem;
+        border-radius: 20px 0px 20px 0px;
+    }
+
+    .header-flex {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto;
+        row-gap: 20px;
+        align-items: center;
+    }
+
+    .logo-section {
+        grid-column: 1;
+        grid-row: 1;
+        text-align: left;
+    }
+
+    .search-box {
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: end;
+        width: 100%;
+        max-width: 200px;
+    }
+
+    .mobile-menu-toggle {
+        display: block;
+        grid-column: 1;
+        grid-row: 2;
+        justify-self: start;
+        position: relative;
+        z-index: 2001;
+    }
+
+    .user-actions {
+        grid-column: 2;
+        grid-row: 2;
+        justify-self: end;
+        display: flex;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .user-actions .desktop-only {
+        display: inline-block;
+        font-size: 1.4rem;
+    }
+
+    .icon-badges {
+        gap: 12px;
+    }
+
+    .icon-item {
+        font-size: 1.5rem;
+    }
+
+    .auth-link {
+        font-size: 1rem;
+    }
+
+    .search-box input {
+        font-size: 1.4rem;
+    }
+
+    .bottom-nav {
+        position: absolute;
+        top: 100%;
+        left: -100%;
+        width: 30%;
+        min-width: 200px;
+        height: 100vh;
+        background-color: rgba(218, 246, 215, 0.648);
+        backdrop-filter: blur(2px);
+        -webkit-backdrop-filter: blur(8px);
+        z-index: 999;
+        transition: left 0.6s ease-in-out;
+        box-shadow: 2px 5px 15px rgba(0, 0, 0, 0.2);
+        padding: 30px 20px;
+        display: block;
+    }
+
+    .bottom-nav.active {
+        left: 0;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0;
+        margin: 0;
+        gap: 20px;
+    }
+
+    .nav-links li {
+        width: 100%;
+        text-align: left;
+    }
+
+    .nav-links li a {
+        display: block;
+        width: 100%;
+        font-size: 1.5rem;
+        color: #005a1a;
+        font-weight: bold;
+        text-transform: uppercase;
+        padding: 12px 0;
+        border-bottom: 1px solid rgba(0, 90, 26, 0.15);
+        transition: color 0.3s ease, padding-left 0.3s ease;
+    }
+
+    .nav-links li a:hover {
+        color: #000000;
+        padding-left: 10px;
+    }
+
+    .desktop-only {
+        display: none;
+    }
+
+    .mobile-only {
+        display: block;
+    }
+
+    .bg-text {
+        letter-spacing: 2px;
+    }
+
+    .cText h1 {
+        font-size: 3.4rem;
+    }
+
+    .cText h2 {
+        font-size: 3rem;
+    }
+
+    .inner-disc h1 {
+        font-size: 3rem;
+    }
+
+    .inner-disc h3 {
+        font-size: 2.3rem;
+        letter-spacing: 3px;
+    }
+
+    .about-inner h2 {
+        font-size: 3.5rem;
+    }
+
+    .product-header {
+        gap: 10px;
+    }
+
+    .product-header h2,
+    .product-header .price {
+        font-size: 3.5rem;
+    }
+
+    .decor {
+        display: none;
+    }
+}
+
+/* ==========================================================================
+   03. Extra Small Devices (Max Width: 480px)
+   ========================================================================== */
+@media (max-width: 480px) {
+    .blog-inner > div:nth-child(2) h3 {
+        font-size: 2.9rem;
+    }
+}
