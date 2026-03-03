@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="https://kit.fontawesome.com/8136054904.js" crossorigin="anonymous"></script>
+    <title>Food Restaurant</title>
+</head>
+
+<body>
+    
+    <header>
+        <div class="top-nav">
+            <div class="container header-flex">
+                
+                <div class="logo-section">
+                    <i class="fa-solid fa-utensils"></i>
+                    <div class="logo-text">Company Logo</div>
+                </div>
+    
+                <div class="search-box">
+                    <input type="text" placeholder="Search here">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+    
+                <div class="user-actions">
+                    <a href="#" class="auth-link desktop-only">Register / Login</a>
+                    <div class="icon-badges">
+                        <div class="icon-item">
+                            <i class="fa-regular fa-heart"></i>
+                            <span class="badge">1</span>
+                        </div>
+                        <div class="icon-item">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span class="badge">1</span>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="mobile-menu-toggle" onclick="toggleMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+    
+            </div>
+        </div>
+    
+        <nav class="bottom-nav" id="mobileNav">
+            <ul class="nav-links">
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about-us">ABOUT US</a></li>
+                <li><a href="#service">SERVICE</a></li>
+                <li><a href="#pricing">PRICING</a></li>
+                <li><a href="#blog">BLOG</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="cText">
+                <h1>AMERICAN FOOD</h1>
+                <h2>The Best Taste Food</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ex porro amet vel pariatur sequi sapiente temporibus reprehenderit facilis! Vero.</p>
+                <button class="btn-classic">ORDER NOW</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about-us">
+        <div class="container">
+            <div class="classic-head">
+                <div class="head-section">
+                    <div class="bg-text">ABOUT US</div>
+                    <h2 class="main-title">ABOUT US</h2>
+                    <p class="description">
+                        Lorem Ipsum available, but the majority have suffered alteration <br>
+                        in some form by injected humour
+                    </p>
+                </div>
+            </div>
+            
+            <div class="about-bottom">
+                <div class="about-inner">
+                    <h2>Let food be thy medicine <br> medicine be thy food.</h2>
+                    <p>Lorem Ipsum available, but the majority have suffered alteration in some form by injected humour randomise words which don't look even slightly believable. If you are going to use a passage</p>
+                    <p>Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text.</p>
+                    <div class="button-group">
+                        <button class="btn-classic">READ MORE</button>
+                    </div>
+                </div>
+                <div class="about-image-wrapper">
+                    <div class="image-container">
+                        <img src="img/1.jpg" alt="Food Image">
+                        <div class="play-button">
+                            <svg viewBox="0 0 24 24" width="80" height="80">
+                                <path fill="#ff0000" d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-bottom">
+                <div class="about-image-wrapper">
+                    <div class="image-container">
+                        <img src="img/1.jpg" alt="Food Image">
+                        <div class="play-button">
+                            <svg viewBox="0 0 24 24" width="80" height="80">
+                                <path fill="#ff0000" d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-inner">
+                    <h2>Let food be thy medicine <br> medicine be thy food.</h2>
+                    <p>Lorem Ipsum available, but the majority have suffered alteration in some form by injected humour randomise words which don't look even slightly believable. If you are going to use a passage</p>
+                    <p>Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text.</p>
+                    <div class="button-group">
+                        <button class="btn-classic">READ MORE</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="service">
+        <div class="container">
+            <div class="classic-head">
+                <div class="head-section">
+                    <div class="bg-text">SERVICE</div>
+                    <h2 class="main-title">SERVICE</h2>
+                    <p class="description">
+                        Lorem Ipsum available, but the majority have suffered alteration <br>
+                        in some form by injected humour
+                    </p>
+                </div>
+            </div>
+    
+            <div class="product-card">
+                <div class="product-info">
+                    <div class="product-header">
+                        <h2>Peanut butter</h2>
+                        <span class="price">$45</span>
+                    </div>
+                    <p class="product-desc">
+                        Lorem Ipsum available, but the majority have suffered alteration in
+                        some form, by injected humour, or randomised words which don't
+                        look even slightly believable. If you are going to use a passage
+                        of Lorem Ipsum, you need to be sure
+                    </p>
+                    <button class="btn-classic">BUY NOW</button>
+                </div>
+                <div class="product-image">
+                    <img src="img/3.webp" alt="Peanut butter">
+                </div>
+            </div>
+    
+            <div class="product-card">
+                <div class="product-info">
+                    <div class="product-header">
+                        <h2>Pumpkin Pie</h2>
+                        <span class="price">$35</span>
+                    </div>
+                    <p class="product-desc">
+                        Lorem Ipsum available, but the majority have suffered alteration in
+                        some form, by injected humour, or randomised words which don't
+                        look even slightly believable. If you are going to use a passage
+                        of Lorem Ipsum, you need to be sure
+                    </p>
+                    <button class="btn-classic">BUY NOW</button>
+                </div>
+                <div class="product-image">
+                    <img src="img/9.webp" alt="Pumpkin Pie">
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-info">
+                    <div class="product-header">
+                        <h2>Jambalaya</h2>
+                        <span class="price">$50</span>
+                    </div>
+                    <p class="product-desc">
+                        Lorem Ipsum available, but the majority have suffered alteration in
+                        some form, by injected humour, or randomised words which don't
+                        look even slightly believable. If you are going to use a passage
+                        of Lorem Ipsum, you need to be sure
+                    </p>
+                    <button class="btn-classic">BUY NOW</button>
+                </div>
+                <div class="product-image">
+                    <img src="img/2.webp" alt="Jambalaya">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="discount-section banner-one">
+        <div class="container">
+            <div class="inner-disc">
+                <h5>Special</h5>
+                <h1>SALE 50% DISCOUNT</h1>
+                <h3>ALL FOOD PRODUCTS</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum suscipit illo ullam?</p>
+                <button class="btn-classic">DISCOVER NOW</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing">
+        <div class="container">
+            <div class="classic-head">
+                <div class="head-section">
+                    <div class="bg-text">PRICING</div>
+                    <h2 class="main-title">PRICING</h2>
+                    <p class="description">
+                        Lorem Ipsum available, but the majority have suffered alteration <br>
+                        in some form by injected humour
+                    </p>
+                </div>
+            </div>
+    
+            <div class="pricing-cards">
+                <div class="card">
+                    <div class="card-top">
+                        <h3>Basic</h3>
+                        <h5>$35</h5>
+                    </div>
+                    <div class="card-bottom">
+                        <h4>6 pis Chiken <br> 2 pis Beef Chiken <br> 2 Pis Burger</h4>
+                        <button class="btn-classic">BUY NOW</button>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="hot-ribbon">HOT</div>
+                    <div class="card-top">
+                        <h3>Standard</h3>
+                        <h5>$45</h5>
+                    </div>
+                    <div class="card-bottom">
+                        <h4>6 pis Chiken <br> 2 pis Beef Chiken <br> 2 Pis Burger</h4>
+                        <button class="btn-classic">BUY NOW</button>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-top">
+                        <h3>Premium</h3>
+                        <h5>$50</h5>
+                    </div>
+                    <div class="card-bottom">
+                        <h4>6 pis Chiken <br> 2 pis Beef Chiken <br> 2 Pis Burger</h4>
+                        <button class="btn-classic">BUY NOW</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="discount-section banner-two right-aligned-banner">
+        <div class="container">
+            <div class="inner-disc">
+                <h5>Special</h5>
+                <h1>SALE 50% DISCOUNT</h1>
+                <h3>ALL FOOD PRODUCTS</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum suscipit illo ullam?</p>
+                <button class="btn-classic">DISCOVER NOW</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog">
+        <div class="container">
+            <div class="classic-head">
+                <div class="head-section">
+                    <div class="bg-text">BLOG</div>
+                    <h2 class="main-title">BLOG</h2>
+                    <p class="description">
+                        Lorem Ipsum available, but the majority have suffered alteration <br>
+                        in some form by injected humour
+                    </p>
+                </div>
+            </div>
+            
+            <div class="blog-inner">
+                <div><img src="img/6.webp" alt="Blog Image 1"></div>
+                <div>
+                    <h3>Eat food. Not too much <br> mostly plants.</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Laboriosam obcaecati quibusdam nam commodi non culpa repudiandae nisi dignissimos temporibus sunt.</p>
+                    <button class="btn-classic">Read More</button>
+                </div>
+                <div><img src="img/7.webp" alt="Blog Image 2"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="decor shape-left">
+            <svg width="80" height="80" viewBox="0 0 100 100">
+                <polygon points="50,10 90,80 10,80" fill="#148332" transform="rotate(-20 50 50) translate(-10, 0)" />
+                <polygon points="50,10 90,80 10,80" fill="none" stroke="white" stroke-width="4" stroke-dasharray="8,8" transform="rotate(-20 50 50)" />
+            </svg>
+        </div>
+
+        <div class="decor shape-right">
+            <svg width="80" height="80" viewBox="0 0 100 100">
+                <circle cx="40" cy="40" r="28" fill="#148332" />
+                <circle cx="60" cy="60" r="28" fill="none" stroke="white" stroke-width="4" stroke-dasharray="8,8" />
+            </svg>
+        </div>
+
+        <div class="footer-content" id="contact">
+            <div class="footer-logo">
+                <i class="fa-solid fa-utensils"></i> <span>Company Logo</span>
+            </div>
+
+            <h2 class="footer-title">AMERICAN FOOD</h2>
+            <h4 class="footer-subtitle">The Best Taste Food</h4>
+
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+
+            <a href="#" class="footer-link">yourwebsite.com</a>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const mobileNav = document.getElementById('mobileNav');
+            const menuIcon = document.querySelector('.mobile-menu-toggle i');
+
+            mobileNav.classList.toggle('active');
+
+            if (mobileNav.classList.contains('active')) {
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            } else {
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            }
+        }
+    </script>
+</body>
+
+</html>
